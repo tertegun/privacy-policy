@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebijakan Privasi - Pengelola Situs dengan Sinkronisasi</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #202124;
+        }
+        h1, h2, h3 {
+            color: #1a73e8;
+        }
+        .last-updated {
+            color: #5f6368;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Kebijakan Privasi</h1>
+    <p class="last-updated">Terakhir diperbarui: [Tanggal]</p>
+    
+    <section>
+        <h2>1. Tentang Ekstensi</h2>
+        <p>"Pengelola Situs dengan Sinkronisasi + Edit Judul" adalah ekstensi Chrome yang membantu pengguna mengelola dan menyinkronkan daftar situs favorit mereka dengan akun Chrome.</p>
+    </section>
+    
+    <section>
+        <h2>2. Data yang Dikumpulkan</h2>
+        <p>Ekstensi ini mengumpulkan data berikut:</p>
+        <ul>
+            <li><strong>URL dan judul halaman web</strong>: Hanya ketika Anda sengaja menambahkan situs ke daftar melalui context menu, shortcut keyboard, atau tombol di popup</li>
+            <li><strong>Metadata penggunaan</strong>:
+                <ul>
+                    <li>Waktu terakhir situs dikunjungi</li>
+                    <li>Jumlah kunjungan ke situs</li>
+                    <li>Waktu penambahan situs ke daftar</li>
+                </ul>
+            </li>
+            <li><strong>Preferensi pengguna</strong>: Urutan filter yang Anda atur melalui drag & drop</li>
+        </ul>
+    </section>
+    
+    <section>
+        <h2>3. Cara Data Disimpan</h2>
+        <p>Semua data disimpan secara lokal di perangkat Anda menggunakan:</p>
+        <ul>
+            <li><strong>chrome.storage.sync</strong>: Untuk menyinkronkan daftar situs antar perangkat yang login dengan akun Chrome yang sama</li>
+            <li><strong>chrome.storage.local</strong>: Untuk data sementara selama proses edit judul</li>
+        </ul>
+        <p>Data TIDAK dikirim ke server eksternal manapun.</p>
+    </section>
+    
+    <section>
+        <h2>4. Data yang TIDAK Dikumpulkan</h2>
+        <p>Ekstensi ini TIDAK mengumpulkan:</p>
+        <ul>
+            <li>Informasi identitas pribadi (nama, email, dll)</li>
+            <li>Informasi keuangan atau pembayaran</li>
+            <li>Kata sandi atau kredensial login</li>
+            <li>Riwayat browsing lengkap Anda</li>
+            <li>Lokasi GPS atau alamat IP</li>
+            <li>Konten halaman web (teks, gambar, video)</li>
+            <li>Data formulir atau input pengguna</li>
+        </ul>
+    </section>
+    
+    <section>
+        <h2>5. Akses ke Data</h2>
+        <p>Hanya Anda yang dapat mengakses data Anda melalui:</p>
+        <ul>
+            <li>Popup ekstensi untuk melihat dan mengelola daftar</li>
+            <li>Fitur ekspor/backup untuk menyalin data ke clipboard</li>
+            <li>Chrome Sync untuk akses antar perangkat</li>
+        </ul>
+        <p>Pengembang tidak memiliki akses ke data Anda.</p>
+    </section>
+    
+    <section>
+        <h2>6. Penghapusan Data</h2>
+        <p>Anda dapat menghapus data kapan saja dengan:</p>
+        <ul>
+            <li>Menghapus situs individual dari daftar di popup</li>
+            <li>Menghapun ekstensi dari browser (semua data lokal akan dihapus)</li>
+            <li>Mengosongkan data sync melalui Chrome Settings → Sync and Google services → Review your synced data</li>
+        </ul>
+    </section>
+    
+    <section>
+        <h2>7. Izin yang Digunakan</h2>
+        <p>Ekstensi memerlukan izin berikut:</p>
+        <ul>
+            <li><strong>storage</strong>: Untuk menyimpan dan menyinkronkan daftar situs</li>
+            <li><strong>tabs & activeTab</strong>: Untuk mendapatkan URL dan judul tab saat ini saat menambahkan situs</li>
+            <li><strong>contextMenus</strong>: Untuk menambahkan item ke menu klik kanan halaman web</li>
+        </ul>
+    </section>
+    
+    <section>
+        <h2>8. Kontak</h2>
+        <p>Jika Anda memiliki pertanyaan tentang kebijakan privasi ini, silakan hubungi:</p>
+        <p>[Email atau formulir kontak Anda]</p>
+    </section>
+</body>
+</html>
